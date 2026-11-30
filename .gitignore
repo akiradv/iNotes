@@ -1,0 +1,9 @@
+bin/
+obj/
+win-x64/
+publish/
+releases/
+.vs/
+*.user
+*.suo
+Thumbs.db
